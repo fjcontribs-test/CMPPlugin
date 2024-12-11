@@ -1,6 +1,6 @@
 // To run this example, use the following command:
 //
-//   ./example < data/pythia8_Zq_vshort.dat
+//   ./example-CMP < ../data/pythia8_Zq_vshort.dat
 //
 // NB: the example file reads in a file with 6 light flavours
 //     (though for this algorithm we need to strip off all but one), and

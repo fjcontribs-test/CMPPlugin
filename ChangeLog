@@ -1,3 +1,11 @@
+2024-12-11  Gavin Salam
+
+	* example-CMP.cc:
+	changed example line to reflect actual usage
+
+	* include/fastjet/contrib/CMPPlugin.hh:
+	added fastjet/contrib to #include "FlavInfo.hh"
+
 2024-12-11 Rene Poncelet:
 	* [many files]:
 	Initial creation and import of CMPPlugin version 1.0.0 from 

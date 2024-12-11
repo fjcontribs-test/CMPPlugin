@@ -10,7 +10,7 @@
 #ifndef __CMPPLUGIN_HH__
 #define __CMPPLUGIN_HH__
 
-#include "FlavInfo.hh"
+#include "fastjet/contrib/FlavInfo.hh"
 // to facilitate use with fjcore
 #ifndef __FJC_FLAVINFO_USEFJCORE__
 #include "fastjet/NNH.hh"
