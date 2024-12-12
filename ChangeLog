@@ -1,3 +1,17 @@
+2024-12-12  Rene Poncelet
+
+	* AUTHORS:
+	corrected attributions
+
+	* README:
+	Reflect corrected structure of a single plugin
+
+	* include/fastjet/contrib/CMPPlugin.hh:
+	Fixed authorship in headers
+
+	* example-CMP.cc:
+	Fixed authorship in headers
+
 2024-12-11  Gavin Salam
 
 	* example-CMP.cc:
