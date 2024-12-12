@@ -9,7 +9,9 @@
 //----------------------------------------------------------------------
 // $Id$
 //
-// Copyright (c) 2023, Fabrizio Caola, Radoslaw Grabarczyk, 
+// Copyright (c) 2024, Michal Czakon, Alexander Mitov, and Rene Poncelet
+//
+// based on initial version by Fabrizio Caola, Radoslaw Grabarczyk,
 // Maxwell Hutt, Gavin P. Salam, Ludovic Scyboz, and Jesse Thaler
 //
 //----------------------------------------------------------------------

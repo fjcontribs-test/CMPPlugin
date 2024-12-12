@@ -1,21 +1,7 @@
-CMPPlugin Contrib
-===============
-
-This contrib provides a range of tools for studying Jet Flavour,
-provided jointly by several groups who are active on the subject (see
-[AUTHORS](AUTHORS)).
-
-It includes
-
-- Flavoured anti-kT algorithm by Czakon-Mitov-Poncelet ([CMPPlugin](#cmpplugin))
-
-**The CMPPlugin code needs FastJet ≥ 3.4.1 to compile**
-
 CMPPlugin 
 =========
 
-/// Implementation of the 
-
+/// Implementation of the CMP flavoured anti-kt algorithm
 
 This code provides an implementation of the flavoured anti-kt algorithm
 from

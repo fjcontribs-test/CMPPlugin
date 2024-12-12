@@ -1,11 +1,14 @@
-
 /// Implementation of the flavoured anti-kt algorithm
 /// by Michal Czakon, Alexander Mitov and Rene Poncelet,
 /// as described in https://arxiv.org/pdf/2205.11879 (v2)
 ///
+/// Authors: Michal Czakon, Alexander Mitov, and Rene Poncelet
+///
+/// based on initial version by
+///
 /// Authors: Fabrizio Caola, Radoslaw Grabarczyk, Maxwell Hutt,
-//           Rene Poncelet, Gavin P. Salam, Ludovic Scyboz,
-//           and Jesse Thaler
+///          Gavin P. Salam, Ludovic Scyboz, and Jesse Thaler
+///
 
 #ifndef __CMPPLUGIN_HH__
 #define __CMPPLUGIN_HH__
